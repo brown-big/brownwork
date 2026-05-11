@@ -1,0 +1,143 @@
+/* Tab component styles — 디자인 토큰만 사용, hex/rgb 금지 */
+
+/* ─── Tab (개별 탭 아이템) ─────────────────────────────── */
+
+.melon-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+  font-family: var(--font-family-sans);
+  font-style: normal;
+  font-weight: var(--font-weight-bold);
+  white-space: nowrap;
+  position: relative;
+  box-sizing: border-box;
+  transition:
+    color 0.1s ease,
+    border-color 0.1s ease;
+  text-decoration: none;
+  outline: none;
+  flex-shrink: 0;
+}
+
+.melon-tab:disabled {
+  cursor: not-allowed;
+}
+
+/* ─── Size: lg ──────────────────────────────────────────── */
+
+.melon-tab--lg {
+  gap: var(--spacing-xxs);
+  padding-left: var(--spacing-6);
+  padding-right: var(--spacing-6);
+  padding-top: var(--spacing-14);
+  padding-bottom: var(--spacing-14);
+  font-size: var(--font-size-17);
+  line-height: var(--line-height-28);
+  color: var(--color-text-grey);
+  border-bottom: 1.5px solid transparent;
+}
+
+.melon-tab--lg:hover:not(:disabled) {
+  color: var(--color-text-accent);
+  border-bottom-color: var(--color-border-accent);
+}
+
+.melon-tab--lg:focus-visible:not(:disabled),
+.melon-tab--lg.melon-tab--selected:not(:disabled) {
+  color: var(--color-text-accent);
+  border-bottom-color: var(--color-border-accent);
+}
+
+.melon-tab--lg:disabled {
+  color: var(--color-text-disabled);
+  border-bottom-color: transparent;
+}
+
+/* ─── Size: md ──────────────────────────────────────────── */
+
+.melon-tab--md {
+  gap: var(--spacing-xxs);
+  padding: var(--spacing-10);
+  font-size: var(--font-size-13);
+  line-height: var(--line-height-16);
+  color: var(--color-text-secondary-dark-grey);
+  border-bottom: 1.5px solid transparent;
+}
+
+.melon-tab--md:hover:not(:disabled) {
+  color: var(--color-text-accent);
+}
+
+.melon-tab--md:focus-visible:not(:disabled),
+.melon-tab--md.melon-tab--selected:not(:disabled) {
+  color: var(--color-text-accent);
+  border-bottom-color: var(--color-border-accent);
+}
+
+.melon-tab--md:disabled {
+  color: var(--color-text-disabled);
+  border-bottom-color: transparent;
+}
+
+/* ─── Size: sm ──────────────────────────────────────────── */
+
+.melon-tab--sm {
+  padding-left: var(--spacing-2);
+  padding-right: var(--spacing-2);
+  font-size: var(--font-size-13);
+  line-height: var(--line-height-16);
+  color: var(--color-text-secondary-dark-grey);
+  border-bottom: 1.5px solid transparent;
+}
+
+.melon-tab--sm:hover:not(:disabled) {
+  color: var(--color-text-primary-black);
+}
+
+.melon-tab--sm:focus-visible:not(:disabled),
+.melon-tab--sm.melon-tab--selected:not(:disabled) {
+  color: var(--color-text-primary-black);
+  border-bottom-color: var(--color-border-grey);
+}
+
+.melon-tab--sm:disabled {
+  color: var(--color-text-disabled);
+  border-bottom-color: transparent;
+}
+
+/* ─── 아이콘 컨테이너 ──────────────────────────────────── */
+
+.melon-tab__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--spacing-lg);
+  height: var(--spacing-lg);
+}
+
+/* ─── TabList ──────────────────────────────────────────── */
+
+.melon-tab-list {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+/* ─── 구분선(divider) ──────────────────────────────────── */
+
+.melon-tab-list__divider {
+  flex-shrink: 0;
+  width: 1px;
+  height: var(--spacing-xs);
+  background-color: var(--color-border-default);
+}
+
+.melon-tab-list--sm .melon-tab-list__divider {
+  background-color: var(--color-text-light-grey);
+}

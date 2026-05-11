@@ -1,5 +1,53 @@
 import StyleDictionary from "style-dictionary";
 
+// ── 커스텀 transform: dimension → px (rem 대신 px 사용) ──
+StyleDictionary.registerTransform({
+  name: "size/px-melon",
+  type: "value",
+  filter: (token) => token.type === "dimension",
+  transform: (token) => {
+    const val = parseFloat(token.value);
+    if (isNaN(val)) return token.value;
+    if (val === 0) return "0";
+    return `${val}px`;
+  },
+});
+
+// ── 커스텀 transform: color → hex (rgba 대신 hex 유지) ──
+StyleDictionary.registerTransform({
+  name: "color/hex-melon",
+  type: "value",
+  transitive: true,
+  filter: (token) => token.type === "color",
+  transform: (token) => {
+    // 이미 hex 형식이면 그대로 반환
+    const val = String(token.value);
+    if (val.startsWith("#")) return val.toLowerCase();
+    return val;
+  },
+});
+
+// ── 커스텀 transform group: css-melon ──
+StyleDictionary.registerTransformGroup({
+  name: "css-melon",
+  transforms: [
+    "attribute/cti",
+    "name/kebab",
+    "time/seconds",
+    "html/icon",
+    "size/px-melon",
+    "color/hex-melon",
+    "asset/url",
+    "fontFamily/css",
+    "cubicBezier/css",
+    "strokeStyle/css/shorthand",
+    "border/css/shorthand",
+    "typography/css/shorthand",
+    "transition/css/shorthand",
+    "shadow/css/shorthand",
+  ],
+});
+
 // ── 커스텀 Dart 포맷: AppColors 클래스 ──
 StyleDictionary.registerFormat({
   name: "flutter/colors.dart",
@@ -91,7 +139,7 @@ const sd = new StyleDictionary({
   platforms: {
     // CSS 출력 (React용)
     css: {
-      transformGroup: "css",
+      transformGroup: "css-melon",
       buildPath: "src/tokens/",
       files: [
         {

@@ -163,6 +163,8 @@
 | Text/text-info           | --color-text-text-info           | --primitive-blue-600    | #0078d7   |
 | Text/warning             | --color-text-warning             | --primitive-yellow-500  | #f2c94c   |
 | Text/error               | --color-text-error               | --primitive-red-500     | #ff9295   |
+| Text/rank-up             | --color-text-rank-up             | --primitive-red-600     | #d94c5e   |
+| Text/rank-down           | --color-text-rank-down           | --primitive-blue-600    | #0078d7   |
 
 ## 10. Semantic — Icon
 
@@ -222,13 +224,15 @@
 
 ## 14. Radius
 
-| Figma 변수명       | CSS Property  | 값   |
-| ------------------ | ------------- | ---- |
-| Radius/radius-none | --radius-none | 0    |
-| Radius/radius-xxs  | --radius-xxs  | 2px  |
-| Radius/radius-xs   | --radius-xs   | 4px  |
-| Radius/radius-sm   | --radius-sm   | 8px  |
-| Radius/radius-lg   | --radius-lg   | 16px |
+| Figma 변수명       | CSS Property  | 값     |
+| ------------------ | ------------- | ------ |
+| Radius/radius-none | --radius-none | 0      |
+| Radius/radius-xxs  | --radius-xxs  | 2px    |
+| Radius/radius-xs   | --radius-xs   | 4px    |
+| Radius/radius-sm   | --radius-sm   | 8px    |
+| Radius/radius-lg   | --radius-lg   | 16px   |
+| Radius/radius-xl   | --radius-xl   | 24px   |
+| Radius/radius-full | --radius-full | 9999px |
 
 ## 15. Shadow
 

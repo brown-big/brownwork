@@ -1,4 +1,29 @@
 {
   "_설명": "Figma Code Connect 매핑. Claude Code에서 get_code_connect_suggestions 실행 후 자동 생성됨.",
-  "mappings": {}
+  "mappings": {
+    "31:38488": {
+      "componentName": "Logo",
+      "source": "src/components/ui/Logo/Logo.tsx",
+      "label": "React",
+      "figmaUrl": "https://www.figma.com/design/RYC0pKvMbrj95BGceNOJr8?node-id=31-38488"
+    },
+    "50:12865": {
+      "componentName": "StepperButton",
+      "source": "src/components/ui/Stepper/Stepper.tsx",
+      "label": "React",
+      "figmaUrl": "https://www.figma.com/design/RYC0pKvMbrj95BGceNOJr8?node-id=50-12865"
+    },
+    "50:8313": {
+      "componentName": "StepperTab",
+      "source": "src/components/ui/Stepper/Stepper.tsx",
+      "label": "React",
+      "figmaUrl": "https://www.figma.com/design/RYC0pKvMbrj95BGceNOJr8?node-id=50-8313"
+    },
+    "2111:5743": {
+      "componentName": "Icon",
+      "source": "src/components/ui/Icon/Icon.tsx",
+      "label": "React",
+      "figmaUrl": "https://www.figma.com/design/RYC0pKvMbrj95BGceNOJr8?node-id=2111-5743"
+    }
+  }
 }

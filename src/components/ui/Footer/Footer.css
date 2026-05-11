@@ -1,0 +1,135 @@
+/* ─── Footer 루트 ─────────────────────────────────────── */
+
+.melon-footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  align-items: center;
+  background-color: var(--color-surface-white);
+  padding: var(--spacing-lg) var(--spacing-lg) var(--spacing-2xl);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ─── 상단 메뉴 ──────────────────────────────────────── */
+
+.melon-footer__menu {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.melon-footer__menu-list {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.melon-footer__menu-item {
+  display: flex;
+  align-items: center;
+}
+
+.melon-footer__menu-item + .melon-footer__menu-item {
+  padding-left: var(--spacing-md);
+}
+
+.melon-footer__menu-link {
+  display: inline-block;
+  padding: var(--spacing-md) var(--spacing-xxs);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-15);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-16);
+  color: var(--primitive-grey-500);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.melon-footer__menu-link:hover {
+  color: var(--color-text-secondary-dark-grey);
+}
+
+/* ─── 약관/정책 링크 ─────────────────────────────────── */
+
+.melon-footer__policy {
+  width: 100%;
+}
+
+.melon-footer__policy-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-xs);
+  list-style: none;
+  margin: 0;
+  padding: var(--spacing-xxs) 0 0;
+}
+
+.melon-footer__policy-item {
+  display: flex;
+  align-items: center;
+}
+
+.melon-footer__policy-link {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-12);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-16);
+  color: var(--color-text-secondary-dark-grey);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: default;
+}
+
+.melon-footer__policy-link--bold {
+  font-weight: var(--font-weight-bold);
+}
+
+a.melon-footer__policy-link {
+  cursor: pointer;
+}
+
+a.melon-footer__policy-link:hover {
+  text-decoration: underline;
+}
+
+/* ─── 회사 정보 ──────────────────────────────────────── */
+
+.melon-footer__company {
+  width: 100%;
+}
+
+.melon-footer__company-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.melon-footer__company-item {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-12);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-18);
+  color: var(--primitive-grey-500);
+  white-space: nowrap;
+}
+
+.melon-footer__company-item + .melon-footer__company-item::before {
+  content: "";
+  display: inline-block;
+  width: 1px;
+  height: 0.75em;
+  background-color: var(--color-border-default);
+  margin: 0 var(--spacing-xs);
+  vertical-align: middle;
+}

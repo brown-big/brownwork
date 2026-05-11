@@ -1,0 +1,68 @@
+/* SearchBar component styles — 디자인 토큰만 사용, hex/rgb 금지 */
+
+.melon-search-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  background-color: var(--color-surface-white);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border-accent);
+  padding-left: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-top: var(--spacing-sm);
+  padding-bottom: var(--spacing-sm);
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.melon-search-bar--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ─── Input ──────────────────────────────────────────────── */
+
+.melon-search-bar__input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-13);
+  font-weight: var(--font-weight-regular);
+  line-height: normal;
+  color: var(--color-text-primary-black);
+  min-width: 0;
+}
+
+.melon-search-bar__input::placeholder {
+  color: var(--color-text-light-grey);
+}
+
+.melon-search-bar__input:disabled {
+  cursor: not-allowed;
+  color: var(--color-text-disabled);
+}
+
+/* ─── Clear button ────────────────────────────────────────── */
+
+.melon-search-bar__clear {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  color: var(--color-icon-grey);
+  flex-shrink: 0;
+}
+
+.melon-search-bar__clear:hover {
+  color: var(--color-icon-black);
+}
+
+.melon-search-bar__clear:disabled {
+  cursor: not-allowed;
+  color: var(--color-icon-disabled);
+}

@@ -1,0 +1,168 @@
+/* Navbar component styles — 디자인 토큰만 사용, hex/rgb 금지 */
+
+/* ─── 루트 ─────────────────────────────────────────────── */
+
+.melon-navbar {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background-color: var(--color-surface-white);
+  box-sizing: border-box;
+}
+
+/* ─── UtilMenu 행 ───────────────────────────────────────── */
+
+.melon-navbar__util {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-xxs) var(--spacing-lg);
+}
+
+.melon-navbar__util-left {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.melon-navbar__util-right {
+  display: flex;
+  align-items: center;
+}
+
+.melon-navbar__util-right-item {
+  display: flex;
+  align-items: center;
+}
+
+/* 유틸 탭 사이 세로 구분선 */
+.melon-navbar__util-divider {
+  display: inline-block;
+  width: 1px;
+  height: var(--spacing-md);
+  background-color: var(--color-border-divider);
+  margin-left: var(--spacing-xs);
+  margin-right: var(--spacing-xs);
+  flex-shrink: 0;
+}
+
+/* 유틸 탭 버튼 */
+.melon-navbar__util-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xxs);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--spacing-xxs) var(--spacing-xs);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-12);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-14);
+  color: var(--color-text-grey);
+}
+
+.melon-navbar__util-tab--selected {
+  color: var(--color-text-primary-black);
+  font-weight: var(--font-weight-bold);
+}
+
+.melon-navbar__util-tab-icon {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.melon-navbar__util-tab-label {
+  white-space: nowrap;
+}
+
+/* ─── Main 행 (로고 + 검색바 + 인기검색어) ─────────────── */
+
+.melon-navbar__main {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xl);
+  padding: var(--spacing-sm) var(--spacing-lg);
+}
+
+/* ─── 로고 영역 ─────────────────────────────────────────── */
+
+.melon-navbar__logo {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+/* ─── 검색바 영역 ───────────────────────────────────────── */
+
+.melon-navbar__search {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ─── 인기검색어 영역 ───────────────────────────────────── */
+
+.melon-navbar__keyword {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xxs);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-13);
+  line-height: var(--line-height-16);
+}
+
+.melon-navbar__keyword-rank {
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-accent);
+}
+
+.melon-navbar__keyword-text {
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-primary-black);
+}
+
+/* ─── GnbMenu 행 ────────────────────────────────────────── */
+
+.melon-navbar__gnb {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--color-border-default);
+  padding: 0 var(--spacing-lg);
+}
+
+/* GnbMenu 내 TabList가 flex: 1을 차지하도록 */
+.melon-navbar__gnb > .melon-tab-list {
+  flex: 1;
+  min-width: 0;
+}
+
+/* 우측 고정 탭 */
+.melon-navbar__gnb-extra {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+/* ─── RankBadge ─────────────────────────────────────────── */
+
+.melon-rank-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xxs);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-12);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-14);
+  border-radius: var(--radius-full);
+  padding-left: var(--spacing-xxs);
+  padding-right: var(--spacing-xxs);
+}
+
+.melon-rank-badge--up {
+  color: var(--color-text-rank-up);
+}
+
+.melon-rank-badge--down {
+  color: var(--color-text-rank-down);
+}

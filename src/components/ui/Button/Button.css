@@ -1,0 +1,126 @@
+/* Button component styles — 디자인 토큰만 사용, hex/rgb 금지 */
+
+.melon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-family-sans);
+  font-style: normal;
+  text-align: center;
+  white-space: nowrap;
+  transition:
+    background-color 0.1s ease,
+    color 0.1s ease,
+    border-color 0.1s ease;
+  outline: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  overflow: clip;
+  position: relative;
+}
+
+.melon-btn__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: var(--spacing-xs);
+  padding-right: var(--spacing-xs);
+}
+
+/* ─── Size ─────────────────────────────────────────────── */
+
+.melon-btn--lg {
+  height: 52px; /* ⚠️ 누락된 토큰: Figma lg 버튼 높이 52px, 토큰 없음 */
+  padding-left: var(--spacing-xl);
+  padding-right: var(--spacing-xl);
+  padding-top: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  font-size: var(--font-size-15);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-18);
+}
+
+.melon-btn--md {
+  height: var(--spacing-3xl);
+  padding-left: var(--spacing-md);
+  padding-right: var(--spacing-md);
+  padding-top: var(--spacing-sm);
+  padding-bottom: var(--spacing-sm);
+  font-size: var(--font-size-15);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-18);
+}
+
+.melon-btn--sm {
+  height: var(--spacing-xl);
+  padding-left: var(--spacing-xs);
+  padding-right: var(--spacing-xs);
+  padding-top: var(--spacing-xxs);
+  padding-bottom: var(--spacing-xxs);
+  font-size: var(--font-size-12);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-18);
+}
+
+/* ─── Variant: filled ───────────────────────────────────── */
+
+.melon-btn--filled {
+  background-color: var(--color-surface-accent);
+  color: var(--color-text-primary-white);
+  border: none;
+}
+
+.melon-btn--filled:hover:not(:disabled) {
+  background-color: var(--color-surface-active);
+}
+
+.melon-btn--filled:focus-visible:not(:disabled) {
+  background-color: var(--color-surface-active);
+  outline: 2px solid var(--color-border-focused);
+  outline-offset: 2px;
+}
+
+.melon-btn--filled:active:not(:disabled) {
+  background-color: var(--color-surface-pressed);
+}
+
+.melon-btn--filled:disabled {
+  background-color: var(--color-surface-grey);
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+  border: none;
+}
+
+/* ─── Variant: outline ──────────────────────────────────── */
+
+.melon-btn--outline {
+  background-color: var(--color-surface-light-grey);
+  color: var(--color-text-secondary-dark-grey);
+  border: 1.5px solid var(--color-border-default);
+}
+
+.melon-btn--outline:hover:not(:disabled) {
+  background-color: var(--color-surface-grey);
+  border-color: var(--color-border-grey);
+}
+
+.melon-btn--outline:focus-visible:not(:disabled) {
+  background-color: var(--color-surface-grey);
+  border-color: var(--color-border-focused);
+  outline: 2px solid var(--color-border-focused);
+  outline-offset: 2px;
+}
+
+.melon-btn--outline:active:not(:disabled) {
+  background-color: var(--color-surface-grey);
+  border-color: var(--color-border-grey);
+}
+
+.melon-btn--outline:disabled {
+  background-color: var(--color-surface-light-grey);
+  color: var(--color-text-disabled);
+  border: 1.5px solid var(--color-border-disabled);
+  cursor: not-allowed;
+}

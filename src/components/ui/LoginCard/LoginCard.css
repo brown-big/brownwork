@@ -1,0 +1,80 @@
+/* LoginCard component styles — 디자인 토큰만 사용, hex/rgb 금지 */
+
+/* ─── Card container ───────────────────────────────────── */
+
+.melon-login-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xs);
+  width: 280px;
+  padding: var(--spacing-xl) 18px;
+  background-color: var(--color-surface-light-grey);
+  border: 1px solid var(--color-border-default);
+  box-sizing: border-box;
+}
+
+/* ─── Top row ───────────────────────────────────────────── */
+
+.melon-login-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+/* ─── Guide text ────────────────────────────────────────── */
+
+.melon-login-card__guide {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-12);
+  font-weight: var(--font-weight-regular);
+  font-style: normal;
+  line-height: var(--line-height-18);
+  color: var(--color-text-light-grey);
+  margin: 0;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* ─── Register tab button ───────────────────────────────── */
+
+.melon-login-card__tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: var(--spacing-xxs);
+  padding-right: var(--spacing-xxs);
+  border: none;
+  border-bottom: 1px solid transparent;
+  background: none;
+  cursor: pointer;
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-12);
+  font-weight: var(--font-weight-regular);
+  font-style: normal;
+  line-height: var(--line-height-18);
+  color: var(--color-text-light-grey);
+  text-align: center;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition:
+    color 0.1s ease,
+    border-color 0.1s ease;
+}
+
+.melon-login-card__tab:hover {
+  color: var(--color-text-primary-black);
+}
+
+.melon-login-card__tab--active {
+  color: var(--color-text-primary-black);
+  border-bottom-color: var(--color-border-grey);
+}
+
+/* ─── Login button — full width override ───────────────── */
+
+.melon-login-card__btn {
+  width: 100%;
+}

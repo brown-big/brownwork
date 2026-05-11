@@ -1,0 +1,226 @@
+/* ChartList component styles — 디자인 토큰만 사용, hex/rgb 금지 */
+
+/* ─── Container ──────────────────────────────────────────── */
+
+.melon-chart-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  background-color: var(--color-surface-white);
+  border: 1px solid var(--color-border-default);
+  overflow: hidden;
+  width: 280px;
+  box-sizing: border-box;
+}
+
+/* ─── Tabs ───────────────────────────────────────────────── */
+
+.melon-chart-list__tabs {
+  display: flex;
+  align-items: stretch;
+  border-bottom: 1px solid var(--color-border-default);
+  width: 100%;
+}
+
+.melon-chart-list__tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xxs);
+  flex: 1;
+  padding: 6px 0;
+  background: none;
+  border: none;
+  border-top: 2px solid transparent;
+  cursor: pointer;
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-13);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-light-grey);
+  white-space: nowrap;
+  transition:
+    color 0.1s ease,
+    border-color 0.1s ease;
+  box-sizing: border-box;
+}
+
+.melon-chart-list__tab:hover {
+  color: var(--color-text-secondary);
+}
+
+.melon-chart-list__tab--active {
+  border-top-color: var(--color-border-secondary);
+  color: var(--color-text-secondary);
+}
+
+.melon-chart-list__tab-icon {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  color: currentColor;
+}
+
+/* ─── Item List ──────────────────────────────────────────── */
+
+.melon-chart-list__items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* ─── Item Row ───────────────────────────────────────────── */
+
+.melon-chart-list__item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-xs);
+  border-bottom: 1px solid var(--color-border-default);
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.melon-chart-list__item--white {
+  background-color: var(--color-surface-white);
+}
+
+.melon-chart-list__item--grey {
+  background-color: var(--color-surface-grey);
+}
+
+/* 1위 아이템 (featured): 상하 패딩 조금 더 */
+.melon-chart-list__item:first-child {
+  padding: var(--spacing-sm) var(--spacing-xs);
+}
+
+/* ─── Rank Number ────────────────────────────────────────── */
+
+.melon-chart-list__rank {
+  flex-shrink: 0;
+  width: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.melon-chart-list__rank-number {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-15);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-18);
+  font-style: italic;
+}
+
+/* ─── Rank Change ────────────────────────────────────────── */
+
+.melon-chart-list__rank-change {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  width: 18px;
+  padding-bottom: 2px;
+}
+
+.melon-chart-list__rank-diff {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-10);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-grey);
+  line-height: 13px;
+}
+
+.melon-chart-list__rank-diff--up {
+  color: var(--color-text-rank-up);
+}
+
+.melon-chart-list__rank-diff--down {
+  color: var(--color-text-rank-down);
+}
+
+/* ─── Album Thumbnail ────────────────────────────────────── */
+
+.melon-chart-list__album {
+  flex-shrink: 0;
+  border: 1px solid var(--color-border-default);
+  overflow: hidden;
+  width: 48px;
+  height: 48px;
+  box-sizing: border-box;
+}
+
+.melon-chart-list__thumb {
+  width: 48px;
+  height: 48px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.melon-chart-list__thumb-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.melon-chart-list__thumb-placeholder {
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-surface-grey);
+}
+
+/* ─── Song Info ──────────────────────────────────────────── */
+
+.melon-chart-list__info {
+  flex: 1 0 0;
+  min-width: 0;
+  display: flex;
+  gap: var(--spacing-xxs);
+  align-items: center;
+  padding-top: 2px;
+  overflow: hidden;
+}
+
+/* 1위(featured)는 세로 스택 */
+.melon-chart-list__info--featured {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding-top: 2px;
+}
+
+.melon-chart-list__title {
+  margin: 0;
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-12);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-primary-black);
+  line-height: var(--line-height-16);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.melon-chart-list__artist {
+  margin: 0;
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-12);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-light-grey);
+  line-height: 15px; /* ⚠️ 누락된 토큰: 15px 라인 높이 */
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ─── Footer Buttons ─────────────────────────────────────── */
+
+.melon-chart-list__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-xs);
+  width: 100%;
+  box-sizing: border-box;
+}
