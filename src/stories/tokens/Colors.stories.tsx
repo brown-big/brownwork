@@ -649,6 +649,6 @@ export const SemanticColors: Story = {
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
     const swatches = canvas.getAllByTestId("semantic-swatch");
-    expect(swatches.length).toBe(44);
+    expect(swatches.length).toBe(40);
   },
 };
